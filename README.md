@@ -14,11 +14,11 @@ Free PHP SQLite Vault is a personal tool, especially useful when you run it on y
 
 ## Installation
 
-1. Put the project in `D:\xampp\htdocs\free-php-sqlite-vault`.
-2. Enable the required PHP extensions in `D:\xampp\php\php.ini`, then restart Apache.
-3. Open `http://localhost/free-php-sqlite-vault/`.
+1. Place the project in a directory served by your PHP web server, or configure a virtual host for it.
+2. Enable the required PHP extensions in the `php.ini` used by the web server, then restart or reload the server.
+3. Open the URL configured for the project in your browser.
 
-The required extensions are `sodium`, `pdo_sqlite`, `mbstring`, and `zlib`. For this XAMPP layout, the app creates its data directory at `D:\xampp\free-php-sqlite-vault_data`, outside `htdocs`. Set `VAULT_DATA_DIR` in the PHP server environment to use another directory outside the web root. The data directory contains `vault.sqlite` and `key.txt`; keep both private and back them up together. Encrypted content cannot be recovered if the key is lost.
+The app stores its data in a separate directory outside the web root. Set `VAULT_DATA_DIR` in the PHP server environment to choose a different location; it must also be outside the web root. The data directory contains `vault.sqlite` and `key.txt`. Keep both private and back them up together. Encrypted content cannot be recovered if the key is lost.
 
 ## Using the app
 
@@ -30,7 +30,7 @@ Entry content and explanations are encrypted with Sodium. Titles, categories, an
 
 ## Demo entries
 
-To add sample entries, run `D:\xampp\php\php.exe tools\seed_demo.php` from the project folder. The examples are fictional and contain no real credentials. Running the seeder again does not duplicate entries.
+To add sample entries, run `php tools/seed_demo.php` from the project directory using a PHP CLI installation with the required extensions enabled. The examples are fictional and contain no real credentials. Running the seeder again does not duplicate entries.
 
 ## License
 
