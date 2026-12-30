@@ -2,6 +2,10 @@
 
 A self-hosted PHP vault for organizing commands, passwords, API tokens, and snippets. Create categories and tags, search English and Persian titles, and copy or edit entries. It uses SQLite and PHP's Sodium extension without external libraries or services.
 
+## Purpose
+
+Free PHP SQLite Vault is a personal tool, especially useful when you run it on your own local server. It keeps your commands, code snippets, and notes organized in one place, so you can find them later without scattering them across a collection of text files. Bringing the things you use together can make day-to-day work feel more organized and help reduce mental clutter.
+
 ## Requirements
 
 - PHP 8.0 or newer
